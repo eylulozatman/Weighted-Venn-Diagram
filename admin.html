@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Administrator Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="window" style="width: 650px; height: 90vh;">
+        <div class="title-bar">
+            <div class="title-bar-text">
+                <svg width="14" height="14" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="5" height="5" fill="#ece9d8" stroke="#333"/>
+                    <rect x="9" y="2" width="5" height="5" fill="#ece9d8" stroke="#333"/>
+                    <rect x="5.5" y="9" width="5" height="5" fill="#ece9d8" stroke="#333"/>
+                </svg>
+                System Administrator: Quiz Architect
+            </div>
+            <div class="title-bar-controls">
+                <button class="btn-ctrl btn-close" onclick="window.location.href='index.html'">X</button>
+            </div>
+        </div>
+        
+        <div class="window-content" style="flex-direction: column; overflow-y: auto;">
+            <div class="group-box" style="margin-top: 10px;">
+                <legend>Metadata Initialization</legend>
+                <div class="group-content" style="display:-flex; align-items:center;">
+                    <span style="font-weight:bold;">Quiz Title:</span> 
+                    <input type="text" id="quiz-title" style="width: 75%; border: 1px solid #7f9db9; padding: 3px; font-family: Tahoma; font-size: 12px; margin-left:10px;">
+                </div>
+            </div>
+            
+            <div class="group-box" style="flex-grow: 1; display: flex; flex-direction: column; overflow:hidden;">
+                <legend>Database: Question Entries</legend>
+                <div id="questions-container" class="group-content" style="overflow-y: auto; flex-grow: 1; margin-bottom: 10px; padding-right:10px;">
+                    <!-- Question blocks generated dynamically -->
+                </div>
+                
+                <div style="display: flex; gap: 10px; border-top: 1px dashed #dcdcdc; padding-top: 10px;">
+                    <button id="btn-add-q">Add Question Entry</button>
+                    <button id="btn-save" style="font-weight: bold; margin-left:auto; color:#0055e5;">Publish & Save System</button>
+                    <button onclick="window.location.href='index.html'">Return to Viewer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

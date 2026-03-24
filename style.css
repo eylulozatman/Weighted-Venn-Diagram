@@ -1,0 +1,191 @@
+/* Windows XP Luna Classic Style */
+body {
+    background-color: #004e98;
+    background-image: url('data:image/svg+xml;utf8,<svg width="4" height="4" xmlns="http://www.w3.org/2000/svg"><rect width="4" height="4" fill="none"/><rect width="1" height="1" fill="rgba(255,255,255,0.05)"/></svg>');
+    font-family: Tahoma, 'Trebuchet MS', sans-serif;
+    color: #000;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.window {
+    background-color: #ece9d8;
+    border: 3px solid #0055e5;
+    border-radius: 8px 8px 0 0;
+    width: 850px;
+    height: 600px;
+    box-shadow: 4px 4px 15px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+}
+
+.title-bar {
+    background: linear-gradient(to right, #0058e6 0%, #288dfb 15%, #0058e6 40%, #0058e6 60%, #3a93ff 85%, #0058e6 100%);
+    color: white;
+    padding: 4px 6px;
+    text-shadow: 1px 1px 2px #0f3088;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px 5px 0 0;
+    height: 30px;
+}
+
+.title-bar-text {
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.title-bar-controls {
+    display: flex;
+    gap: 2px;
+}
+
+.btn-ctrl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 21px;
+    height: 21px;
+    border: 1px solid white;
+    box-shadow: 0px 1px 1px rgba(0,0,0,0.3), inset 0px 1px 1px rgba(255,255,255,0.5);
+    border-radius: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: default;
+    background: linear-gradient(to bottom, #8fa3ff 0%, #4667ff 100%);
+    color: white;
+    text-shadow: none;
+    line-height: 1;
+}
+
+.btn-ctrl:active {
+    background: linear-gradient(to bottom, #4667ff 0%, #8fa3ff 100%);
+    box-shadow: inset 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.btn-close {
+    background: linear-gradient(to right, #e38276 0%, #d83b27 30%, #e05443 60%, #e38276 100%);
+}
+
+.btn-close:active {
+    background: #d83b27;
+}
+
+.window-content {
+    flex-grow: 1;
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+}
+
+/* Classic Sidebar Container */
+.sidebar {
+    width: 220px;
+    background: #ece9d8;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.group-box {
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    padding: 15px 10px 10px;
+    position: relative;
+    background: #ece9d8;
+    box-shadow: inset 1px 1px #fff;
+}
+
+.group-box legend {
+    color: #0033d5;
+    position: absolute;
+    top: -8px;
+    left: 8px;
+    background: #ece9d8;
+    padding: 0 4px;
+    font-size: 11px;
+    font-family: Tahoma, sans-serif;
+}
+
+.group-content {
+    font-size: 11px;
+    color: #000;
+}
+
+/* Classic Button Outset/Inset Emulation */
+button {
+    background: #ece9d8;
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-bottom: 2px solid #a9a9a9;
+    border-right: 2px solid #a9a9a9;
+    border-radius: 3px;
+    padding: 6px 12px;
+    font-family: Tahoma, sans-serif;
+    font-size: 11px;
+    cursor: default; /* Classic apps often used default arrow over buttons */
+    color: #000;
+}
+
+button:active {
+    border-top: 2px solid #a9a9a9;
+    border-left: 2px solid #a9a9a9;
+    border-bottom: 2px solid white;
+    border-right: 2px solid white;
+    padding: 7px 11px 5px 13px; /* visual push */
+}
+
+/* Specific button disabled styling */
+button:disabled {
+    color: #888;
+    text-shadow: 1px 1px 0 #fff;
+}
+
+.stat-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    border-bottom: 1px dashed #dcdcdc;
+    padding-bottom: 2px;
+}
+
+.color-indicator {
+    width: 12px;
+    height: 12px;
+    border: 1px solid #888;
+    margin-right: 8px;
+    box-shadow: inset 0px 0px 2px rgba(0,0,0,0.2);
+}
+
+.val-text {
+    margin-left: auto;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+/* Canvas Box */
+.venn-container {
+    flex-grow: 1;
+    background: #ffffff;
+    border: 1px solid #7f9db9; /* Classic IE window border */
+    box-shadow: inset 2px 2px 3px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+svg {
+    width: 100%;
+    height: 100%;
+}
